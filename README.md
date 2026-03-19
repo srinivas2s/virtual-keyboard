@@ -20,15 +20,9 @@ This project demonstrates real-time hand tracking and gesture recognition for Hu
 
 - Python 3.10+
 - OpenCV
-- MediaPipe
 - NumPy
 
 ---
 
 ## Installation
 
-### Clone the Repository
-
-```bash
-git clone https://github.com/your-username/virtual-keyboard.git
-cd virtual-keyboard
